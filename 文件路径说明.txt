@@ -1,0 +1,5 @@
+File Header.java路径：
+C:\Users\尹才兴\AppData\Roaming\JetBrains\IntelliJIdea2022.2\fileTemplates\includes
+
+实时模板（ycx-tmeplete.xml）路径：
+C:\Users\尹才兴\AppData\Roaming\JetBrains\IntelliJIdea2022.2\templates
